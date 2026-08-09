@@ -1,0 +1,17 @@
+# 인증키 (절대 커밋 금지)
+.env
+
+# 캐시 / 임시
+.cache/
+__pycache__/
+*.pyc
+corpcode_cache.xml
+*.log
+*_실행로그*.txt
+검증_*.txt
+
+# 실행 산출물 (samples/ 의 예시 파일만 저장소에 포함)
+재무데이터/
+시공사분석/
+FNGUIDE검증/
+~$*.xlsx

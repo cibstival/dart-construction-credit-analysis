@@ -1,0 +1,4 @@
+openpyxl>=3.1
+requests>=2.31
+# LLM_BACKEND=api 로 실행할 때만 필요 (기본 cli 백엔드는 불필요)
+anthropic>=0.40
